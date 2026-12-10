@@ -1,129 +1,49 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your entire site, values
-# which you are expected to set up once and rarely need to edit after that.
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# `jekyll serve`. If you change this file, please restart the server process.
+# Site settings — Kaicheng Chen's academic website
+# Theme: AcademicPages (fork of Minimal Mistakes), loaded as a remote theme.
+# For technical reasons this file is *NOT* reloaded automatically by `jekyll serve`.
 remote_theme: "mmistakes/minimal-mistakes@4.24.0"
 
 # Site Settings
-locale                   : "China"
+locale                   : "en"
 title                    : "KAICHENG CHEN 陈凯诚"
 title_separator          : "-"
-name                     : &name "Kaicheng Chen 陈凯诚"
-description              : # &description "I'm an Assistant Professor in the School of Economics at Shanghai University of Finance and Economics (SUFE)."
-url                      : https://kaichengchen.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
+name                     : "Kaicheng Chen 陈凯诚"
+description              : "Personal website of Kaicheng Chen, Assistant Professor of Economics at Shanghai University of Finance and Economics (SUFE). Econometrics: high-dimensional methods, fixed-smoothing inference, panel data models."
+url                      : https://kaichengchen.github.io
+baseurl                  : ""
 repository               : "KaichengChen/kaichengchen.github.io"
-teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
-breadcrumbs              : false # true, false (default)
+teaser                   :
+breadcrumbs              : false
 words_per_minute         : 160
-future                   : true
-read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
-talkmap_link             : false #change to true to add link to talkmap on talks page
+future                   : false
+read_more                : "disabled"
+og_image                 : "photos/grand-canyon.jpg" # default share image, relative to /images/
 comments:
-  provider               : # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"
-  disqus:
-    shortname            :
-  discourse:
-    server               : # https://meta.discourse.org/t/embedding-discourse-comments-via-javascript/31963 , e.g.: meta.discourse.org
-  facebook:
-    appid                :
-    num_posts            : # 5 (default)
-    colorscheme          : # "light" (default), "dark"
-staticman:
-  allowedFields          : ['name', 'email', 'url', 'message']
-  branch                 : "gh-pages" # "master", "gh-pages"
-  commitMessage          : "New comment."
-  filename               : comment-{@timestamp}
-  format                 : "yml"
-  moderation             : true
-  path                   : "_data/comments/{options.slug}"
-  requiredFields         : ['name', 'email', 'message']
-  transforms:
-    email                : "md5"
-  generatedFields:
-    date:
-      type               : "date"
-      options:
-        format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
+  provider               : false
 atom_feed:
-  path                   : # blank (default) uses feed.xml
+  path                   :
 
-# SEO Related
+# SEO (Google verification uses google6c16330781858d28.html at the repo root)
 google_site_verification :
-bing_site_verification   :
-alexa_site_verification  :
-yandex_site_verification :
 
-# Social Sharing
-#twitter:
- # username               : &twitter
-#facebook:
- # username               :
- # app_id                 :
- # publisher              :
-# og_image                 :  # Open Graph/Twitter default site image
-# For specifying social profiles
-# - https://developers.google.com/structured-data/customize/social-profiles
-# social:
- # type                   : # Person or Organization (defaults to Person)
- # name                   : # If the user or organization name differs from the site's name
- # links: # An array of links to social media profiles
-
-
-# Analytics
-#analytics:
-  #provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
- # google:
-    #tracking_id          :
-
+# Analytics — GoatCounter (privacy-friendly); snippet in _includes/analytics-providers/custom.html
+analytics:
+  provider               : "custom"
 
 # Site Author
 author:
   name             : "Kaicheng Chen"
-  # avatar          : "https://s2.loli.net/2023/10/30/CkxPJiufchYGtQR.jpg"
-  avatar           : "https://s2.loli.net/2024/10/22/GpjavqowuYdZ3ly.jpg"
+  avatar           : "avatar.jpg"   # served from /images/
   bio              : "Assistant Professor, School of Economics, SUFE."
   location         : "Shanghai, CN"
-  employer         :
-  #pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  googlescholar    : "https://scholar.google.com/citations?user=5xwuvo4AAAAJ&hl=zh-CN&oi=ao"
   email            : "chenkaicheng@sufe.edu.cn"
-  #researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
-  uri              :
-  bitbucket        :
-  codepen          :
-  dribbble         :
-  flickr           :
-  facebook         :
-  foursquare       :
-  github           : 
-  google_plus      :
-  keybase          :
-  instagram        :
-  impactstory      : 
-  lastfm           :
-  linkedin         :
-  orcid            : 
-  pinterest        :
-  soundcloud       :
-  stackoverflow    : 
-  steam            :
-  tumblr           :
-  twitter          : 
-  vine             :
-  weibo            :
-  xing             :
-  youtube          :
-  wikipedia        :
-
+  github           : "KaichengChen"
+  googlescholar    : "https://scholar.google.com/citations?user=5xwuvo4AAAAJ&hl=zh-CN&oi=ao"
 
 # Reading Files
 include:
   - .htaccess
   - _pages
-  - files
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
@@ -131,22 +51,11 @@ exclude:
   - .bundle
   - .jekyll-assets-cache
   - .sass-cache
-  - CHANGELOG
-  - Capfile
   - Gemfile
-  - Gruntfile.js
   - LICENSE
   - README
-  - Rakefile
-  - assets/js/_main.js
-  - assets/js/plugins
-  - assets/js/vendor
-  - config
-  - gulpfile.js
-  - log
   - node_modules
   - package.json
-  - tmp
   - vendor
 keep_files:
   - .git
@@ -154,14 +63,12 @@ keep_files:
 encoding: "utf-8"
 markdown_ext: "markdown,mkdown,mkdn,mkd,md"
 
-
 # Conversion
 markdown: kramdown
 highlighter: rouge
 lsi: false
 excerpt_separator: "\n\n"
 incremental: false
-
 
 # Markdown Processing
 kramdown:
@@ -174,36 +81,8 @@ kramdown:
   smart_quotes: lsquo,rsquo,ldquo,rdquo
   enable_coderay: false
 
-
-# Collections
-collections:
-  teaching:
-    output: true
-    permalink: /:collection/:path/
-  research:
-    output: true
-    permalink: /:collection/:path/
-  portfolio:
-    output: false
-    permalink: /:collection/:path/
-  talks:
-    output: false
-    permalink: /:collection/:path/
-
-
 # Defaults
 defaults:
-  # _posts
-  - scope:
-      path: ""
-      type: posts
-    values:
-      layout: single
-      author_profile: true
-      read_time: true
-      comments: true
-      share: true
-      related: true
   # _pages
   - scope:
       path: ""
@@ -211,72 +90,15 @@ defaults:
     values:
       layout: single
       author_profile: true
-  # _teaching
-  - scope:
-      path: ""
-      type: teaching
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
-  # _research
-  - scope:
-      path: ""
-      type: _research
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
-  # _statements
-  - scope:
-      path: ""
-      type: statements
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true    
-  # _publications
-  - scope:
-      path: ""
-      type: publications
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
-  # _portfolio
-  - scope:
-      path: ""
-      type: portfolio
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comment: true
-  # _talks
-  - scope:
-      path: ""
-      type: talks
-    values:
-      layout: talk
-      author_profile: true
-      share: true
 
 # Sass/SCSS
 sass:
   sass_dir: _sass
-  style: compressed # http://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
-
+  style: compressed
 
 # Outputting
 permalink: /:categories/:title/
-# paginate: 5 # amount of posts to show
-# paginate_path: /page:num/
-timezone: America/Los_Angeles # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
-
+timezone: Asia/Shanghai
 
 # Plugins
 plugins:
@@ -294,38 +116,7 @@ whitelist:
   - jekyll-feed
   - jemoji
 
-
-# Archives
-#  Type
-#  - GitHub Pages compatible archive pages built with Liquid ~> type: liquid (default)
-#  - Jekyll Archives plugin archive pages ~> type: jekyll-archives
-#  Path (examples)
-#  - Archive page should exist at path when using Liquid method or you can
-#    expect broken links (especially with breadcrumbs enabled)
-#  - <base_path>/tags/my-awesome-tag/index.html ~> path: /tags/
-#  - <base_path/categories/my-awesome-category/index.html ~> path: /categories/
-#  - <base_path/my-awesome-category/index.html ~> path: /
-category_archive:
-  type: liquid
-  path: /categories/
-tag_archive:
-  type: liquid
-  path: /tags/
-# https://github.com/jekyll/jekyll-archives
-# jekyll-archives:
-#   enabled:
-#     - categories
-#     - tags
-#   layouts:
-#     category: archive-taxonomy
-#     tag: archive-taxonomy
-#   permalinks:
-#     category: /categories/:name/
-#     tag: /tags/:name/
-
-
 # HTML Compression
-# - http://jch.penibelst.de/
 compress_html:
   clippings: all
   ignore:
