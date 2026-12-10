@@ -24,7 +24,7 @@ Personal academic website of Kaicheng Chen, built on the [AcademicPages](https:/
 
 **Add a news item** — edit `_data/news.yml`: copy a block to the TOP, set `date: "YYYY-MM"`, `icon`, `text` (markdown allowed), and optional `link` / `link_text`. Future dates automatically get an "Upcoming" badge. The homepage shows the 8 newest items; the rest collapse under "More news".
 
-**Add a photo** — put a compressed JPEG (about 1600 px wide or less) in `images/photos/`, then add a `<figure class="photo">` block in `_pages/photos.md`.
+**Add a photo** — put the JPEG in `images/photos/` (photos are kept at original resolution and lazy-load), then add a `<figure class="photo">` block in `_pages/photos.md`.
 
 **Add a paper** — copy a `<div class="paper">` card in `_pages/research.md`. Put PDFs in `papers/`, slides in `slides/`, replication archives in `code-replication/`.
 

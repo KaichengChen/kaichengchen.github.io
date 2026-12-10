@@ -11,7 +11,7 @@
 }
 
 /* --- News list --- */
-.news-list {
+ul.news-list {
   list-style: none;
   margin: 0 0 0.5em;
   padding: 0;
@@ -218,4 +218,83 @@ figure.photo {
 .page__content h2 {
   padding-bottom: 0.25em;
   border-bottom: 1px solid $border-color;
+}
+
+/* --- Teaching --- */
+h3.teaching__role {
+  margin: 1.3em 0 0.4em;
+  font-family: $sans-serif;
+  font-size: 0.78em;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: $gray;
+}
+
+ul.course-list {
+  list-style: none;
+  margin: 0 0 1.4em;
+  padding: 0;
+  border-top: 1px solid $border-color;
+}
+
+li.course {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.6em;
+  padding: 0.5em 0.6em;
+  border-bottom: 1px solid $border-color;
+  font-size: 0.95em;
+
+  &:hover { background: mix(#fff, $primary-color, 96%); }
+}
+
+.course__code {
+  flex: 0 0 auto;
+  min-width: 6em;
+  font-family: $monospace;
+  font-size: 0.8em;
+  font-weight: 700;
+  color: $primary-color;
+}
+
+.course__name {
+  flex: 1 1 16em;
+  font-weight: 600;
+}
+
+.course__level {
+  display: inline-block;
+  padding: 0.05em 0.6em;
+  border: 1px solid;
+  border-radius: 999px;
+  font-size: 0.72em;
+  font-weight: 600;
+}
+
+.level-phd {
+  background: mix(#fff, $primary-color, 88%);
+  border-color: mix(#fff, $primary-color, 60%);
+  color: mix(#000, $primary-color, 25%);
+}
+
+.level-master {
+  background: #fdf3e3;
+  border-color: #ecd9b0;
+  color: #8a5a17;
+}
+
+.level-ug {
+  background: #f0efea;
+  border-color: #ddd9cf;
+  color: #6a6f66;
+}
+
+.course__term {
+  margin-left: auto;
+  font-family: $monospace;
+  font-size: 0.8em;
+  color: $gray;
+  white-space: nowrap;
 }
