@@ -1,0 +1,22 @@
+{% comment %}
+  News list rendered from _data/news.yml (newest first, file order).
+  The first 8 items are shown; older items collapse under "More news".
+{% endcomment %}
+{% assign news = site.data.news %}
+{% assign now_ym = site.time | date: "%Y-%m" %}
+{% assign news_shown = 8 %}
+<ul class="news-list">
+  {% for item in news limit: news_shown %}
+    {% include news-item.html item=item now_ym=now_ym %}
+  {% endfor %}
+</ul>
+{% if news.size > news_shown %}
+<details class="news-more">
+  <summary>More news ({{ news.size | minus: news_shown }} older items)</summary>
+  <ul class="news-list">
+    {% for item in news offset: news_shown %}
+      {% include news-item.html item=item now_ym=now_ym %}
+    {% endfor %}
+  </ul>
+</details>
+{% endif %}

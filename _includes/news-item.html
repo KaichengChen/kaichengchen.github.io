@@ -1,0 +1,5 @@
+<li class="news-item">
+  <span class="news-date">{{ include.item.date | split: "-" | reverse | join: "/" }}</span>
+  <span class="news-icon" aria-hidden="true">{{ include.item.icon }}</span>
+  <span class="news-text">{{ include.item.text | markdownify | remove: "<p>" | remove: "</p>" }}{% if include.item.link %} <a class="news-link" href="{{ include.item.link }}">[{{ include.item.link_text | default: "link" }}]</a>{% endif %}{% if include.item.date > include.now_ym %} <span class="badge-upcoming">Upcoming</span>{% endif %}</span>
+</li>
