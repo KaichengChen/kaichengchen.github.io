@@ -87,7 +87,7 @@ redirect_from:
   <p class="paper__links">
     <a class="chip" href="https://arxiv.org/abs/2308.15338">arXiv</a>
     <a class="chip" href="/papers/LPM_CMW.pdf">latest version</a>
-    <a class="chip" href="/code-replication/lpm_simulation_post.zip">code &amp; replication</a>
+    <a class="chip" href="/code-replication/lpm_rep.zip">code &amp; replication</a>
   </p>
   <details class="paper__abstract">
     <summary>Abstract</summary>
