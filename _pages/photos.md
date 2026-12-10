@@ -7,42 +7,58 @@ redirect_from:
   - /photos
 ---
 
-![_DSC1623_new.jpeg](https://s2.loli.net/2023/07/31/awKQphHs2eBm6Dd.jpg)
-<sub>South Rim, Grand Canyon National Park, Arizona.</sub>
+<figure class="photo">
+  <img src="/images/photos/grand-canyon.jpg" alt="South Rim, Grand Canyon National Park, Arizona" loading="lazy">
+  <figcaption>South Rim, Grand Canyon National Park, Arizona.</figcaption>
+</figure>
 
-![_DSC2656.jpeg](https://s2.loli.net/2023/09/02/A8XSmLbMpwD1xIe.jpg)
-<sub>Valley of Fire State Park, Nevada.</sub>
+<figure class="photo">
+  <img src="/images/photos/valley-of-fire.jpg" alt="Valley of Fire State Park, Nevada" loading="lazy">
+  <figcaption>Valley of Fire State Park, Nevada.</figcaption>
+</figure>
 
+<figure class="photo">
+  <img src="/images/photos/antelope-island.jpg" alt="Antelope Island State Park, Utah" loading="lazy">
+  <figcaption>Antelope Island State Park, Utah.</figcaption>
+</figure>
 
-![_DSC4565.jpeg](https://s2.loli.net/2023/09/02/nZdwKNcxQ6I5zGC.jpg)
-<sub>Antelope Island State Park, Utah.</sub>
+<figure class="photo">
+  <img src="/images/photos/big-bend-rio-grande.jpg" alt="Rio Grande Village Nature Trail, Big Bend National Park, Texas" loading="lazy">
+  <figcaption>Rio Grande Village Nature Trail, Big Bend National Park, Texas.</figcaption>
+</figure>
 
+<figure class="photo">
+  <img src="/images/photos/big-bend-border.jpg" alt="US-Mexico border, Big Bend National Park, Texas" loading="lazy">
+  <figcaption>US-Mexico border, Big Bend National Park, Texas.</figcaption>
+</figure>
 
-![_DSC0649.jpeg](https://s2.loli.net/2023/09/03/cftM2PYVpTUC6WB.jpg)
-<sub>Rio Grande Village Nature Trail, Big Bend National Park, Texas.</sub>
+<figure class="photo">
+  <img src="/images/photos/sequoia-general-anonymity.jpg" alt="General Anonymity tree, Sequoia National Park, California" loading="lazy">
+  <figcaption>“General Anonymity”, Sequoia National Park, California.</figcaption>
+</figure>
 
+<figure class="photo">
+  <img src="/images/photos/yosemite-valley.jpg" alt="Yosemite Valley, Yosemite National Park, California" loading="lazy">
+  <figcaption>Yosemite Valley, Yosemite National Park, California.</figcaption>
+</figure>
 
-![_DSC0294.jpeg](https://s2.loli.net/2023/09/03/ESJaePdLMz6Q9tl.jpg)
-<sub>US-Mexico border, Big Bend National Park, Texas.</sub>
+<figure class="photo">
+  <img src="/images/photos/new-orleans-jazz.jpg" alt="Local jazz band parade, Bourbon Street, New Orleans, Louisiana" loading="lazy">
+  <figcaption>Local jazz band parade, Bourbon Street, New Orleans, Louisiana.</figcaption>
+</figure>
 
+<figure class="photo">
+  <img src="/images/photos/olympic-national-park.jpg" alt="Olympic National Park, Washington" loading="lazy">
+  <figcaption>Olympic National Park, Washington.</figcaption>
+</figure>
 
-![_DSC3020.jpeg](https://s2.loli.net/2023/09/03/71sDSFWNfJecmbu.jpg)
-<sub>“General Anonymity”, Sequoia National Park, California.</sub>
+<figure class="photo">
+  <img src="/images/photos/hoh-rainforest.jpg" alt="Hoh Rainforest, Olympic National Park, Washington" loading="lazy">
+  <figcaption>Hoh Rainforest, Olympic National Park, Washington.</figcaption>
+</figure>
 
-
-![_DSC3675.jpeg](https://s2.loli.net/2023/09/03/hXLnudTDibr8a46.jpg)
-<sub>Yosemite Valley, Yosemite National Park, California.</sub>
-
-
-![_DSC9404.jpeg](https://s2.loli.net/2023/09/03/LuSM2wFz9vbDaqm.jpg)
-<sub>Local jazz band parade, Bourbon Street, New Orleans, Louisiana.</sub>
-
-![IMG_4259.jpeg](https://s2.loli.net/2024/08/29/Xd5ZI38vnhoJmOR.jpg)
-<sub>Olympic National Park, Washington.</sub>
-
-![_DSC1050.jpeg](https://s2.loli.net/2024/08/29/VKt3RsySbEPnzd5.jpg)
-<sub>Hoh Rainforest, Olympic National Park, Washington.</sub>
-
-![_DSC0924.jpeg](https://s2.loli.net/2024/08/29/3FMRe4ljXasOZbG.jpg)
-<sub>Lake Angeles Trail, Olympic National Park, Washington.</sub>
+<figure class="photo">
+  <img src="/images/photos/lake-angeles.jpg" alt="Lake Angeles Trail, Olympic National Park, Washington" loading="lazy">
+  <figcaption>Lake Angeles Trail, Olympic National Park, Washington.</figcaption>
+</figure>
 

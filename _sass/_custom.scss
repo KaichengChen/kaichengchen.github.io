@@ -1,0 +1,221 @@
+/* ==========================================================================
+   Custom styles — national-park theme components
+   (news list, paper cards, photos, CV embed, small tweaks)
+   ========================================================================== */
+
+/* --- Homepage hobby note --- */
+.hobby-note {
+  color: $gray;
+  font-style: italic;
+  font-size: 0.95em;
+}
+
+/* --- News list --- */
+.news-list {
+  list-style: none;
+  margin: 0 0 0.5em;
+  padding: 0;
+
+  .news-item {
+    display: flex;
+    align-items: baseline;
+    gap: 0.55em;
+    margin-bottom: 0.5em;
+    font-size: 0.95em;
+    line-height: 1.5;
+  }
+
+  .news-date {
+    flex: 0 0 4.6em;
+    font-family: $monospace;
+    font-size: 0.85em;
+    font-weight: 700;
+    color: $primary-color;
+    white-space: nowrap;
+  }
+
+  .news-icon {
+    flex: 0 0 1.3em;
+  }
+
+  .news-text {
+    flex: 1 1 auto;
+  }
+
+  .news-link {
+    white-space: nowrap;
+  }
+}
+
+.badge-upcoming {
+  display: inline-block;
+  margin-left: 0.35em;
+  padding: 0.05em 0.6em;
+  border: 1px solid mix(#fff, $primary-color, 60%);
+  border-radius: 999px;
+  background: mix(#fff, $primary-color, 88%);
+  color: mix(#000, $primary-color, 25%);
+  font-size: 0.72em;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  vertical-align: 0.08em;
+}
+
+details.news-more {
+  margin-top: 0.4em;
+
+  summary {
+    cursor: pointer;
+    color: $primary-color;
+    font-size: 0.9em;
+    font-weight: 600;
+
+    &:hover { text-decoration: underline; }
+  }
+
+  .news-list { margin-top: 0.6em; }
+}
+
+/* --- Research paper cards --- */
+.paper {
+  margin-bottom: 1.1em;
+  padding: 0.9em 1.2em 1em;
+  background: #fff;
+  border: 1px solid $border-color;
+  border-left: 3px solid $primary-color;
+  border-radius: 6px;
+
+  .paper__title {
+    margin: 0 0 0.25em;
+    font-size: 1.05em;
+    font-style: italic;
+    font-weight: 700;
+    line-height: 1.35;
+  }
+
+  .paper__authors {
+    margin: 0.2em 0;
+    font-size: 0.95em;
+    color: $dark-gray;
+  }
+
+  .paper__meta {
+    margin: 0.25em 0 0.4em;
+    font-size: 0.85em;
+    color: $gray;
+  }
+
+  .paper__links {
+    margin: 0.3em 0 0.2em;
+  }
+
+  .paper__code {
+    margin: 0.3em 0;
+    font-size: 0.88em;
+    color: $dark-gray;
+  }
+
+  .paper__abstract {
+    margin-top: 0.4em;
+
+    summary {
+      cursor: pointer;
+      color: $primary-color;
+      font-size: 0.9em;
+      font-weight: 600;
+
+      &:hover { text-decoration: underline; }
+    }
+
+    p {
+      margin: 0.5em 0 0.2em;
+      font-size: 0.92em;
+      line-height: 1.6;
+      color: $dark-gray;
+    }
+  }
+}
+
+a.chip {
+  display: inline-block;
+  margin: 0 0.4em 0.3em 0;
+  padding: 0.1em 0.65em;
+  border: 1px solid mix(#fff, $primary-color, 55%);
+  border-radius: 4px;
+  background: mix(#fff, $primary-color, 92%);
+  color: mix(#000, $primary-color, 15%);
+  font-size: 0.8em;
+  font-weight: 600;
+  text-decoration: none;
+
+  &:hover {
+    background: $primary-color;
+    border-color: $primary-color;
+    color: #fff;
+    text-decoration: none;
+  }
+
+  &:visited { color: mix(#000, $primary-color, 15%); }
+  &:visited:hover { color: #fff; }
+}
+
+.badge {
+  display: inline-block;
+  margin-left: 0.3em;
+  padding: 0.08em 0.6em;
+  border: 1px solid #ecd9b0;
+  border-radius: 999px;
+  background: #fdf3e3;
+  color: #8a5a17;
+  font-size: 0.78em;
+  font-weight: 600;
+}
+
+/* --- Photos --- */
+figure.photo {
+  margin: 0 0 2.4em;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.14);
+  }
+
+  figcaption {
+    margin-top: 0.55em;
+    font-size: 0.85em;
+    font-style: italic;
+    color: $gray;
+    text-align: center;
+  }
+}
+
+/* --- CV embed --- */
+.cv-actions { margin-bottom: 1em; }
+
+.cv-embed {
+  width: 100%;
+  height: 85vh;
+  min-height: 540px;
+  border: 1px solid $border-color;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+
+  object { width: 100%; height: 100%; }
+  p { padding: 1em; }
+}
+
+/* --- Sidebar avatar --- */
+.author__avatar img {
+  border-radius: 50%;
+}
+
+/* --- Section headings: subtle rule --- */
+.page__content h2 {
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid $border-color;
+}
